@@ -5,6 +5,7 @@ I'm **Fio**!
 ![This is me]()
 
 You can find here my [LinkedIn](https://linkedin.com/in/)
+
 I'm studying a vocational training in [Cuatrovientos](https://cuatrovientos.org)
 
 My skills are:
